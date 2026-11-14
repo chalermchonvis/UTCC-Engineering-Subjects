@@ -14,3 +14,12 @@ Modbus Simulator
   
 Modbus qModMaster
 - https://drive.google.com/file/d/11Osqyyd0PbVd6DgHDSSIH8T8SdiZp7qA/view?usp=sharing
+
+Sktool 7.1.082
+- https://drive.google.com/file/d/1NqjQ3kHkxJoLHtg3LGlFhnEHJvtMBi_O/view?usp=sharing
+
+Dobotstudio Pro (Win64)
+- https://www.dobot-robots.com/insights/news/versions.html
+
+- Cloud Virtual Controller
+- https://portal.dobot-robots.com/cloudVirtualController
